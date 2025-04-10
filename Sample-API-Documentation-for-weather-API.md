@@ -1,7 +1,7 @@
 # Introduction
 ## Overview
 Welcome to the API documentation for Example weather API. This API allows developers to access weather data for any location in the world. Below you will find detailed information about the API endpoints, request parameters, and response formats.
-## Base URLs
+## Base URL
 ```
 https://api.exampleweatherapi.com/v1
 ```
